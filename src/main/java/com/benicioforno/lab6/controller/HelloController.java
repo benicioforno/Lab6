@@ -10,6 +10,6 @@ public class HelloController {
 
   @GetMapping("/message")
   public String helloWorld() {
-    return "Olá, Mundo do SCM ADS Osório.";
+    return "Olá, Mundo do SCM ADS Osório."
   }
 }
